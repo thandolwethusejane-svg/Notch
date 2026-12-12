@@ -1,8 +1,12 @@
-//
-//  AccessibilityPermission.swift
-//  Notch
-//
-//  Created by thandolwethu nhlapo on 2026/12/12.
-//
+import ApplicationServices
 
-import Foundation
+enum AccessibilityPermission {
+    /// Returns true if Notch is allowed to use the Accessibility API.
+    /// If not, macOS shows its prompt and adds Notch to the Accessibility list.
+    @discardableResult
+    static func requestIfNeeded() -> Bool {
+        let key = kAXTrustedCheckOptionPrompt.takeUnretainedValue() as String
+        let options = [key: true] as CFDictionary
+        return AXIsProcessTrustedWithOptions(options)
+    }
+}
