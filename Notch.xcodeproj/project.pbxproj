@@ -7,19 +7,35 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		893127D230CD279A009F2204 /* NotchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127D130CD279A009F2204 /* NotchApp.swift */; };
-		893127D430CD279A009F2204 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127D330CD279A009F2204 /* ContentView.swift */; };
 		893127D630CD27A3009F2204 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 893127D530CD27A3009F2204 /* Assets.xcassets */; };
 		893127D930CD27A3009F2204 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 893127D830CD27A3009F2204 /* Preview Assets.xcassets */; };
+		893127E130CD2BB5009F2204 /* NotchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E030CD2BB5009F2204 /* NotchApp.swift */; };
+		893127E330CD2C48009F2204 /* NotchStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E230CD2C48009F2204 /* NotchStyle.swift */; };
+		893127E530CD2CB9009F2204 /* NotchShape.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E430CD2CB9009F2204 /* NotchShape.swift */; };
+		893127E730CD2E1E009F2204 /* NotchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E630CD2E1E009F2204 /* NotchView.swift */; };
+		893127E930CD2E60009F2204 /* NotchWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E830CD2E60009F2204 /* NotchWindowController.swift */; };
+		893127EB30CD84A5009F2204 /* AccessibilityPermission.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127EA30CD84A4009F2204 /* AccessibilityPermission.swift */; };
+		893127ED30CD8845009F2204 /* NotificationsWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127EC30CD8845009F2204 /* NotificationsWatcher.swift */; };
+		893127EF30CD8A33009F2204 /* MusicController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127EE30CD8A33009F2204 /* MusicController.swift */; };
+		893127F130CD92D6009F2204 /* SettingsWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F030CD92D6009F2204 /* SettingsWindow.swift */; };
+		893127F330CD9305009F2204 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F230CD9305009F2204 /* LaunchAtLogin.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		893127CE30CD279A009F2204 /* Notch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Notch.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		893127D130CD279A009F2204 /* NotchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchApp.swift; sourceTree = "<group>"; };
-		893127D330CD279A009F2204 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		893127D530CD27A3009F2204 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		893127D830CD27A3009F2204 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		893127DA30CD27A3009F2204 /* Notch.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Notch.entitlements; sourceTree = "<group>"; };
+		893127E030CD2BB5009F2204 /* NotchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchApp.swift; sourceTree = "<group>"; };
+		893127E230CD2C48009F2204 /* NotchStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchStyle.swift; sourceTree = "<group>"; };
+		893127E430CD2CB9009F2204 /* NotchShape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchShape.swift; sourceTree = "<group>"; };
+		893127E630CD2E1E009F2204 /* NotchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchView.swift; sourceTree = "<group>"; };
+		893127E830CD2E60009F2204 /* NotchWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchWindowController.swift; sourceTree = "<group>"; };
+		893127EA30CD84A4009F2204 /* AccessibilityPermission.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityPermission.swift; sourceTree = "<group>"; };
+		893127EC30CD8845009F2204 /* NotificationsWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsWatcher.swift; sourceTree = "<group>"; };
+		893127EE30CD8A33009F2204 /* MusicController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicController.swift; sourceTree = "<group>"; };
+		893127F030CD92D6009F2204 /* SettingsWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindow.swift; sourceTree = "<group>"; };
+		893127F230CD9305009F2204 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -52,10 +68,18 @@
 		893127D030CD279A009F2204 /* Notch */ = {
 			isa = PBXGroup;
 			children = (
-				893127D130CD279A009F2204 /* NotchApp.swift */,
-				893127D330CD279A009F2204 /* ContentView.swift */,
 				893127D530CD27A3009F2204 /* Assets.xcassets */,
 				893127DA30CD27A3009F2204 /* Notch.entitlements */,
+				893127E030CD2BB5009F2204 /* NotchApp.swift */,
+				893127F030CD92D6009F2204 /* SettingsWindow.swift */,
+				893127F230CD9305009F2204 /* LaunchAtLogin.swift */,
+				893127EE30CD8A33009F2204 /* MusicController.swift */,
+				893127E230CD2C48009F2204 /* NotchStyle.swift */,
+				893127E430CD2CB9009F2204 /* NotchShape.swift */,
+				893127E630CD2E1E009F2204 /* NotchView.swift */,
+				893127EC30CD8845009F2204 /* NotificationsWatcher.swift */,
+				893127E830CD2E60009F2204 /* NotchWindowController.swift */,
+				893127EA30CD84A4009F2204 /* AccessibilityPermission.swift */,
 				893127D730CD27A3009F2204 /* Preview Content */,
 			);
 			path = Notch;
@@ -101,6 +125,7 @@
 				TargetAttributes = {
 					893127CD30CD279A009F2204 = {
 						CreatedOnToolsVersion = 14.2;
+						LastSwiftMigration = 1420;
 					};
 				};
 			};
@@ -139,8 +164,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				893127D430CD279A009F2204 /* ContentView.swift in Sources */,
-				893127D230CD279A009F2204 /* NotchApp.swift in Sources */,
+				893127ED30CD8845009F2204 /* NotificationsWatcher.swift in Sources */,
+				893127F330CD9305009F2204 /* LaunchAtLogin.swift in Sources */,
+				893127F130CD92D6009F2204 /* SettingsWindow.swift in Sources */,
+				893127E330CD2C48009F2204 /* NotchStyle.swift in Sources */,
+				893127E730CD2E1E009F2204 /* NotchView.swift in Sources */,
+				893127E530CD2CB9009F2204 /* NotchShape.swift in Sources */,
+				893127EB30CD84A5009F2204 /* AccessibilityPermission.swift in Sources */,
+				893127EF30CD8A33009F2204 /* MusicController.swift in Sources */,
+				893127E130CD2BB5009F2204 /* NotchApp.swift in Sources */,
+				893127E930CD2E60009F2204 /* NotchWindowController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -197,7 +230,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -251,7 +284,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				MACOSX_DEPLOYMENT_TARGET = 12.7;
+				MACOSX_DEPLOYMENT_TARGET = 12.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = macosx;
@@ -265,6 +298,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Notch/Notch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -272,6 +306,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Notch/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -281,6 +316,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = com.thando.Notch;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
@@ -290,6 +326,7 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_ENTITLEMENTS = Notch/Notch.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
@@ -297,6 +334,7 @@
 				DEVELOPMENT_ASSET_PATHS = "\"Notch/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
