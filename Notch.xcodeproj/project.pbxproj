@@ -7,6 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		89273CA930D073BA0071A11B /* ClipboardController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CA830D073BA0071A11B /* ClipboardController.swift */; };
+		89273CAB30D076470071A11B /* SearchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CAA30D076470071A11B /* SearchController.swift */; };
+		89273CAD30D077730071A11B /* ControlsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CAC30D077730071A11B /* ControlsController.swift */; };
+		89273CB130D269980071A11B /* KeyboardShortcuts in Frameworks */ = {isa = PBXBuildFile; productRef = 89273CB030D269980071A11B /* KeyboardShortcuts */; };
+		89273CB330D294FF0071A11B /* QuickNotesStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CB230D294FF0071A11B /* QuickNotesStore.swift */; };
+		89273CB530D295490071A11B /* QuickNotesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CB430D295490071A11B /* QuickNotesView.swift */; };
+		89273CB730D295A30071A11B /* RecentFilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CB630D295A30071A11B /* RecentFilesView.swift */; };
+		89273CB930D2CBC40071A11B /* WindowSnapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89273CB830D2CBC40071A11B /* WindowSnapper.swift */; };
 		893127D630CD27A3009F2204 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 893127D530CD27A3009F2204 /* Assets.xcassets */; };
 		893127D930CD27A3009F2204 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 893127D830CD27A3009F2204 /* Preview Assets.xcassets */; };
 		893127E130CD2BB5009F2204 /* NotchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127E030CD2BB5009F2204 /* NotchApp.swift */; };
@@ -19,9 +27,19 @@
 		893127EF30CD8A33009F2204 /* MusicController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127EE30CD8A33009F2204 /* MusicController.swift */; };
 		893127F130CD92D6009F2204 /* SettingsWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F030CD92D6009F2204 /* SettingsWindow.swift */; };
 		893127F330CD9305009F2204 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F230CD9305009F2204 /* LaunchAtLogin.swift */; };
+		893127F530CE7A27009F2204 /* CountdownController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F430CE7A27009F2204 /* CountdownController.swift */; };
+		893127F730CE858F009F2204 /* AgendaController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F630CE858F009F2204 /* AgendaController.swift */; };
+		893127F930CE8E0A009F2204 /* ShelfController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 893127F830CE8E0A009F2204 /* ShelfController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		89273CA830D073BA0071A11B /* ClipboardController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardController.swift; sourceTree = "<group>"; };
+		89273CAA30D076470071A11B /* SearchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchController.swift; sourceTree = "<group>"; };
+		89273CAC30D077730071A11B /* ControlsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ControlsController.swift; sourceTree = "<group>"; };
+		89273CB230D294FF0071A11B /* QuickNotesStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickNotesStore.swift; sourceTree = "<group>"; };
+		89273CB430D295490071A11B /* QuickNotesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickNotesView.swift; sourceTree = "<group>"; };
+		89273CB630D295A30071A11B /* RecentFilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentFilesView.swift; sourceTree = "<group>"; };
+		89273CB830D2CBC40071A11B /* WindowSnapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowSnapper.swift; sourceTree = "<group>"; };
 		893127CE30CD279A009F2204 /* Notch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Notch.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		893127D530CD27A3009F2204 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		893127D830CD27A3009F2204 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
@@ -36,6 +54,9 @@
 		893127EE30CD8A33009F2204 /* MusicController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MusicController.swift; sourceTree = "<group>"; };
 		893127F030CD92D6009F2204 /* SettingsWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsWindow.swift; sourceTree = "<group>"; };
 		893127F230CD9305009F2204 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		893127F430CE7A27009F2204 /* CountdownController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CountdownController.swift; sourceTree = "<group>"; };
+		893127F630CE858F009F2204 /* AgendaController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgendaController.swift; sourceTree = "<group>"; };
+		893127F830CE8E0A009F2204 /* ShelfController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShelfController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,6 +64,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				89273CB130D269980071A11B /* KeyboardShortcuts in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -72,6 +94,7 @@
 				893127DA30CD27A3009F2204 /* Notch.entitlements */,
 				893127E030CD2BB5009F2204 /* NotchApp.swift */,
 				893127F030CD92D6009F2204 /* SettingsWindow.swift */,
+				893127F430CE7A27009F2204 /* CountdownController.swift */,
 				893127F230CD9305009F2204 /* LaunchAtLogin.swift */,
 				893127EE30CD8A33009F2204 /* MusicController.swift */,
 				893127E230CD2C48009F2204 /* NotchStyle.swift */,
@@ -80,6 +103,15 @@
 				893127EC30CD8845009F2204 /* NotificationsWatcher.swift */,
 				893127E830CD2E60009F2204 /* NotchWindowController.swift */,
 				893127EA30CD84A4009F2204 /* AccessibilityPermission.swift */,
+				893127F630CE858F009F2204 /* AgendaController.swift */,
+				893127F830CE8E0A009F2204 /* ShelfController.swift */,
+				89273CA830D073BA0071A11B /* ClipboardController.swift */,
+				89273CAA30D076470071A11B /* SearchController.swift */,
+				89273CAC30D077730071A11B /* ControlsController.swift */,
+				89273CB230D294FF0071A11B /* QuickNotesStore.swift */,
+				89273CB430D295490071A11B /* QuickNotesView.swift */,
+				89273CB630D295A30071A11B /* RecentFilesView.swift */,
+				89273CB830D2CBC40071A11B /* WindowSnapper.swift */,
 				893127D730CD27A3009F2204 /* Preview Content */,
 			);
 			path = Notch;
@@ -109,6 +141,9 @@
 			dependencies = (
 			);
 			name = Notch;
+			packageProductDependencies = (
+				89273CB030D269980071A11B /* KeyboardShortcuts */,
+			);
 			productName = Notch;
 			productReference = 893127CE30CD279A009F2204 /* Notch.app */;
 			productType = "com.apple.product-type.application";
@@ -138,6 +173,9 @@
 				Base,
 			);
 			mainGroup = 893127C530CD2799009F2204;
+			packageReferences = (
+				89273CAF30D269980071A11B /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */,
+			);
 			productRefGroup = 893127CF30CD279A009F2204 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -165,13 +203,23 @@
 			buildActionMask = 2147483647;
 			files = (
 				893127ED30CD8845009F2204 /* NotificationsWatcher.swift in Sources */,
+				89273CAB30D076470071A11B /* SearchController.swift in Sources */,
 				893127F330CD9305009F2204 /* LaunchAtLogin.swift in Sources */,
 				893127F130CD92D6009F2204 /* SettingsWindow.swift in Sources */,
 				893127E330CD2C48009F2204 /* NotchStyle.swift in Sources */,
+				89273CA930D073BA0071A11B /* ClipboardController.swift in Sources */,
+				89273CB730D295A30071A11B /* RecentFilesView.swift in Sources */,
 				893127E730CD2E1E009F2204 /* NotchView.swift in Sources */,
+				893127F730CE858F009F2204 /* AgendaController.swift in Sources */,
+				89273CB530D295490071A11B /* QuickNotesView.swift in Sources */,
 				893127E530CD2CB9009F2204 /* NotchShape.swift in Sources */,
+				89273CB330D294FF0071A11B /* QuickNotesStore.swift in Sources */,
 				893127EB30CD84A5009F2204 /* AccessibilityPermission.swift in Sources */,
 				893127EF30CD8A33009F2204 /* MusicController.swift in Sources */,
+				89273CAD30D077730071A11B /* ControlsController.swift in Sources */,
+				89273CB930D2CBC40071A11B /* WindowSnapper.swift in Sources */,
+				893127F930CE8E0A009F2204 /* ShelfController.swift in Sources */,
+				893127F530CE7A27009F2204 /* CountdownController.swift in Sources */,
 				893127E130CD2BB5009F2204 /* NotchApp.swift in Sources */,
 				893127E930CD2E60009F2204 /* NotchWindowController.swift in Sources */,
 			);
@@ -307,7 +355,9 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Shows your upcoming events in the notch";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Shows your reminders in the notch";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -335,7 +385,9 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_KEY_LSUIElement = YES;
+				INFOPLIST_KEY_NSCalendarsUsageDescription = "Shows your upcoming events in the notch";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSRemindersUsageDescription = "Shows your reminders in the notch";
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -370,6 +422,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		89273CAF30D269980071A11B /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sindresorhus/KeyboardShortcuts";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		89273CB030D269980071A11B /* KeyboardShortcuts */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89273CAF30D269980071A11B /* XCRemoteSwiftPackageReference "KeyboardShortcuts" */;
+			productName = KeyboardShortcuts;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 893127C630CD2799009F2204 /* Project object */;
 }

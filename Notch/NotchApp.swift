@@ -1,4 +1,10 @@
 import SwiftUI
+import KeyboardShortcuts
+
+extension KeyboardShortcuts.Name {
+    static let toggleNotchSearch = Self("toggleNotchSearch",
+                                        default: .init(.space, modifiers: [.option]))
+}
 
 @main
 struct NotchApp: App {
@@ -24,6 +30,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         windowController = NotchWindowController(state: state)
         windowController?.show()
         setupStatusItem()
+
+        // Option+Space (changeable in settings) opens or closes the notch search panel
+        KeyboardShortcuts.onKeyDown(for: .toggleNotchSearch) { [weak self] in
+            self?.windowController?.togglePanel()
+        }
 
         watcher = NotificationWatcher { [weak self] sender, text in
             self?.state.showMessage(sender: sender, text: text)
@@ -51,12 +62,38 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             menu.addItem(mi)
         }
         menu.addItem(.separator())
+        let timerItem = NSMenuItem(title: "Timer", action: nil, keyEquivalent: "")
+        let timerMenu = NSMenu()
+        for minutes in [5, 10, 15, 25, 30, 60] {
+            let mi = NSMenuItem(title: "\(minutes) minutes", action: #selector(startTimer(_:)), keyEquivalent: "")
+            mi.target = self
+            mi.tag = minutes
+            timerMenu.addItem(mi)
+        }
+        if state.countdown.isRunning {
+            timerMenu.addItem(.separator())
+            let cancel = NSMenuItem(title: "Cancel timer (\(state.countdown.display) left)",
+                                    action: #selector(cancelTimer), keyEquivalent: "")
+            cancel.target = self
+            timerMenu.addItem(cancel)
+        }
+        timerItem.submenu = timerMenu
+        menu.addItem(timerItem)
+
         let settingsItem = NSMenuItem(title: "Settings…", action: #selector(openSettings), keyEquivalent: ",")
         settingsItem.target = self
         menu.addItem(settingsItem)
         menu.addItem(NSMenuItem(title: "Quit",
                                 action: #selector(NSApplication.terminate(_:)),
                                 keyEquivalent: "q"))
+    }
+
+    @objc private func startTimer(_ sender: NSMenuItem) {
+        state.countdown.start(minutes: sender.tag)
+    }
+
+    @objc private func cancelTimer() {
+        state.countdown.cancel()
     }
 
     @objc private func openSettings() {
